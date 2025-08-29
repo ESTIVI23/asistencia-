@@ -16,4 +16,5 @@ void draw() {
   // Texto en pantalla
   text("VICTOR HUGO CASTRO RAMIREZ", width/2, height - 30);
   text("facultada ", width/2, height - 60);
+  text("2025", width/2, height - 60);
 }
